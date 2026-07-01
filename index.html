@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Sunshine</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="world"></div>
+<div id="petals"></div>
+<div id="particles"></div>
+
+<main>
+
+<!-- INTRO -->
+<section id="intro" class="screen active">
+  <h1>For my <span>Sunshine</span></h1>
+
+  <div class="glass">
+    <p>This isn't a game.</p>
+    <p>This is a memory built for you.</p>
+    <p>Step inside it.</p>
+    <p class="sig">❤️ your loser</p>
+  </div>
+
+  <!-- FIXED BUTTON (NO INLINE JS) -->
+  <button id="beginBtn">Begin</button>
+</section>
+
+<!-- GAME -->
+<section id="game" class="screen">
+
+  <h2 id="progress"></h2>
+
+  <div id="board"></div>
+
+  <p id="hintText">A memory is waiting...</p>
+
+  <input id="guessInput" maxlength="5" placeholder="TYPE HERE">
+
+  <div class="btns">
+    <button id="guessBtn">Guess</button>
+    <button id="hintBtn">Hint</button>
+  </div>
+
+</section>
+
+<!-- MESSAGE -->
+<section id="message" class="screen">
+
+  <div class="glass glow">
+    <h2 id="wordTitle"></h2>
+    <p id="msgText"></p>
+  </div>
+
+  <button id="nextBtn">Continue</button>
+</section>
+
+<!-- FINAL -->
+<section id="final" class="screen">
+
+  <div class="glass letter">
+    <div id="typed"></div>
+  </div>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
